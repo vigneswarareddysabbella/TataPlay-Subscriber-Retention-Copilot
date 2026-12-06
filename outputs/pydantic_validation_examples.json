@@ -1,0 +1,21 @@
+{
+  "coercion": {
+    "value": {
+      "subscriber_id": null,
+      "category": "billing",
+      "urgency": 3,
+      "wants_refund": false
+    },
+    "error": null
+  },
+  "urgency": {
+    "value": null,
+    "field": "urgency",
+    "error_type": "less_than_equal"
+  },
+  "category": {
+    "value": null,
+    "field": "category",
+    "error_type": "literal_error"
+  }
+}

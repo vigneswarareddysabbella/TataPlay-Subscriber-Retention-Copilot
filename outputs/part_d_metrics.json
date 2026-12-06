@@ -1,0 +1,40 @@
+{
+  "readable_tickets": 146,
+  "classifier": {
+    "weak": {
+      "valid_labels": 0,
+      "correct": 0,
+      "accuracy": 0.0,
+      "retried_429": 18
+    },
+    "zero": {
+      "valid_labels": 146,
+      "correct": 123,
+      "accuracy": 0.8424657534246576,
+      "retried_429": 18
+    },
+    "few": {
+      "valid_labels": 146,
+      "correct": 142,
+      "accuracy": 0.9726027397260274,
+      "retried_429": 18
+    }
+  },
+  "extraction": {
+    "first_valid": 118,
+    "retry_valid": 28,
+    "manual_review": 4
+  },
+  "policy_chunks_400_60": 13,
+  "retrieval_threshold": 0.14547944068908691,
+  "similarity_margin": 0.29095888137817383,
+  "top3_files": 12,
+  "answerable_fact_correct": 12,
+  "unanswerable_rejected": 4,
+  "policy_chunks_200_30": 25,
+  "small_chunk_fact_top3": 12,
+  "briefs": 15,
+  "brief_model_probability_matches": 15,
+  "brief_offer_rules_passed": 15,
+  "extraction_rate_limit_retries": 22
+}

@@ -1,0 +1,137 @@
+{
+  "subscribers": {
+    "shape": [
+      2415,
+      17
+    ],
+    "dtypes": {
+      "subscriber_id": "object",
+      "city": "object",
+      "plan_id": "object",
+      "tenure_months": "int64",
+      "age": "float64",
+      "payment_mode": "object",
+      "auto_renew": "object",
+      "add_on_count": "int64",
+      "monthly_recharge_inr": "int64",
+      "hours_watched_per_week": "float64",
+      "hd_hours_per_week": "float64",
+      "sports_hours_per_week": "float64",
+      "channels_watched": "int64",
+      "support_calls_90d": "int64",
+      "closure_request_logged": "object",
+      "next_cycle_recharge_inr": "float64",
+      "churned": "int64"
+    },
+    "missing": {
+      "subscriber_id": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "city": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "plan_id": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "tenure_months": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "age": {
+        "count": 99,
+        "pct": 4.1
+      },
+      "payment_mode": {
+        "count": 116,
+        "pct": 4.8
+      },
+      "auto_renew": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "add_on_count": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "monthly_recharge_inr": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "hours_watched_per_week": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "hd_hours_per_week": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "sports_hours_per_week": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "channels_watched": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "support_calls_90d": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "closure_request_logged": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "next_cycle_recharge_inr": {
+        "count": 516,
+        "pct": 21.37
+      },
+      "churned": {
+        "count": 0,
+        "pct": 0.0
+      }
+    }
+  },
+  "recharges": {
+    "shape": [
+      13055,
+      6
+    ],
+    "dtypes": {
+      "recharge_id": "object",
+      "subscriber_id": "object",
+      "recharge_date": "object",
+      "amount_inr": "object",
+      "status": "object",
+      "channel": "object"
+    },
+    "missing": {
+      "recharge_id": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "subscriber_id": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "recharge_date": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "amount_inr": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "status": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "channel": {
+        "count": 0,
+        "pct": 0.0
+      }
+    }
+  }
+}

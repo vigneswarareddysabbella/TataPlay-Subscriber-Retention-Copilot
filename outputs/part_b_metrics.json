@@ -1,0 +1,91 @@
+{
+  "split": [
+    1440,
+    480,
+    480
+  ],
+  "threshold": 0.25000000000000006,
+  "selected_model": "random_forest",
+  "validation_costs": {
+    "logistic": {
+      "cost": 56700,
+      "threshold": 0.20000000000000004
+    },
+    "random_forest": {
+      "cost": 52800,
+      "threshold": 0.25000000000000006
+    }
+  },
+  "test_recall": 0.7864077669902912,
+  "test_f1": 0.6067415730337079,
+  "test_cost": 51300,
+  "test_accuracy": 0.78125,
+  "logistic_grid": {
+    "best_params": {
+      "model__C": 1
+    },
+    "mean_f1": 0.5083823444005814,
+    "std": 0.03516860750445307
+  },
+  "forest_grid": {
+    "best_params": {
+      "model__max_depth": 8,
+      "model__max_features": 7,
+      "model__min_samples_leaf": 3
+    },
+    "mean_f1": 0.46888139679181046,
+    "std": 0.06463265116042573
+  },
+  "baselines_and_leakage": {
+    "majority_accuracy": 0.7854166666666667,
+    "logistic_f1": 0.5573770491803278,
+    "default_forest_f1": 0.5142857142857142,
+    "leakage_accuracy": 0.9833333333333333,
+    "leakage_f1": 0.9611650485436893
+  },
+  "forest_top5": [
+    {
+      "feature": "num__support_calls_90d",
+      "importance": 0.24654950989649219
+    },
+    {
+      "feature": "num__recency_days",
+      "importance": 0.08778591849648108
+    },
+    {
+      "feature": "num__tenure_months",
+      "importance": 0.08650492531362763
+    },
+    {
+      "feature": "num__n_success_6m",
+      "importance": 0.07836661721705501
+    },
+    {
+      "feature": "num__hours_watched_per_week",
+      "importance": 0.0587946159818037
+    }
+  ],
+  "logistic_coefficients": [
+    {
+      "feature": "cat__auto_renew_Yes",
+      "coefficient": -1.2909933367423068
+    },
+    {
+      "feature": "num__support_calls_90d",
+      "coefficient": 1.0573955249169553
+    },
+    {
+      "feature": "cat__city_Kolkata",
+      "coefficient": -0.5203772915859339
+    },
+    {
+      "feature": "num__tenure_months",
+      "coefficient": -0.5014212678661735
+    },
+    {
+      "feature": "cat__payment_mode_NetBanking",
+      "coefficient": -0.4945557366419829
+    }
+  ],
+  "missing_recency": 76
+}

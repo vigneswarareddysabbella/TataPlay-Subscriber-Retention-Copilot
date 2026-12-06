@@ -1,0 +1,47 @@
+{
+  "chosen_k": 3,
+  "new_subscriber": {
+    "tenure_months": 4,
+    "hours_watched_per_week": 15,
+    "monthly_recharge_inr": 520,
+    "segment_id_by_distance": 2,
+    "segment_id_by_predict": 2
+  },
+  "correlated_pairs_over_0_9": [
+    {
+      "feature_1": "hours_watched_per_week",
+      "feature_2": "hd_hours_per_week",
+      "correlation": 0.9788028063238217
+    },
+    {
+      "feature_1": "hours_watched_per_week",
+      "feature_2": "sports_hours_per_week",
+      "correlation": 0.9469007133701174
+    },
+    {
+      "feature_1": "hours_watched_per_week",
+      "feature_2": "channels_watched",
+      "correlation": 0.9378396051698829
+    },
+    {
+      "feature_1": "hd_hours_per_week",
+      "feature_2": "sports_hours_per_week",
+      "correlation": 0.9266893059580039
+    },
+    {
+      "feature_1": "hd_hours_per_week",
+      "feature_2": "channels_watched",
+      "correlation": 0.9208447778701108
+    }
+  ],
+  "lasso_zero_coefficients": [
+    "tenure_months",
+    "hours_watched_per_week",
+    "channels_watched",
+    "add_on_count"
+  ],
+  "linear_hours_coef_population_std": 1.9862811492111148,
+  "ridge_hours_coef_population_std": 0.908150983169251,
+  "retention_priority_rows": 15,
+  "retention_priority_churned": 13
+}

@@ -1,0 +1,33 @@
+{
+  "raw_subscriber_rows": 2415,
+  "subscriber_exact_duplicates_removed": 15,
+  "clean_subscriber_rows": 2400,
+  "raw_recharge_rows": 13055,
+  "recharge_exact_duplicates_removed": 60,
+  "unknown_subscriber_recharges_removed": 10,
+  "clean_recharge_rows": 12985,
+  "raw_nonplain_amounts": 366,
+  "malformed_amounts_after_removing_duplicates_and_unknown_ids": 364,
+  "amounts_rebuilt_from_subscriber_plan": 364,
+  "city_counts": {
+    "Mumbai": 524,
+    "Delhi": 436,
+    "Chennai": 391,
+    "Bengaluru": 386,
+    "Hyderabad": 262,
+    "Pune": 245,
+    "Kolkata": 156
+  },
+  "auto_renew_counts": {
+    "No": 1355,
+    "Yes": 1045
+  },
+  "recharge_status_counts": {
+    "success": 11442,
+    "failed": 1422,
+    "pending": 121
+  },
+  "successful_recharge_amount_inr": 6457573.0,
+  "churn_count": 514,
+  "churn_rate": 0.21416666666666667
+}

@@ -1,0 +1,9 @@
+{
+  "missing_auth_status": 401,
+  "wrong_url_status": 404,
+  "length_reason": "length",
+  "memory_answer": "Your name is Vigne.",
+  "thirty_successful_calls": 30,
+  "rate_limit_retries": 3,
+  "total_http_calls": 33
+}
